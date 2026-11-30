@@ -1,0 +1,504 @@
+
+
+Submissions
+Here are your latest answers:
+
+Question 1
+ How would you select only the 'name' and 'age' columns from a DataFrame df?
+
+Choices:
+-
+df['name', 'age']
+-
+df.iloc['name', 'age']
+-
+df.loc['name', 'age']
+-
+df[['name', 'age']]
+Response: df[['name', 'age']]
+
+Feedback: Yes, double square brackets.
+
+Correct answer: df[['name', 'age']]
+
+Score: 1 out of 1 Yes
+
+Question 2
+ What is the correct syntax to replace all occurrences of a value in a DataFrame using pandas?
+
+Choices:
+-
+df.replace(to_replace, value)
+-
+df.change(to_replace, value)
+-
+df.modify(to_replace, value)
+-
+df.swap(to_replace, value)
+Response: df.replace(to_replace, value)
+
+Feedback: Yes, this is correct.
+
+Correct answer: df.replace(to_replace, value)
+
+Score: 1 out of 1 Yes
+
+Question 3
+ What does the dropna() method do in Pandas?
+
+Choices:
+-
+Adds missing values to a DataFrame
+-
+Removes columns with any missing values
+-
+Removes rows with any missing values
+-
+Fills missing values with zeros
+Response: Removes rows with any missing values
+
+Feedback: Yes, it removed rows with missing values.
+
+Correct answer: Removes rows with any missing values
+
+Score: 1 out of 1 Yes
+
+Question 4
+ Which statement is true about industrial data standards?
+
+Choices:
+-
+They are optional guidelines that have no real impact on data usage
+-
+They ensure that data is consistent, reliable, and easy to manage across different systems
+-
+They primarily focus on the aesthetic presentation of data
+-
+They restrict the use of data to within the company they were created in
+Response: They ensure that data is consistent, reliable, and easy to manage across different systems
+
+Feedback: Yes, that is true.
+
+Correct answer: They ensure that data is consistent, reliable, and easy to manage across different systems
+
+Score: 1 out of 1 Yes
+
+Question 5
+ In Numpy, how can you generate an array of 10 zeros?
+
+Choices:
+-
+np.zeros(10)
+-
+np.zero(10)
+-
+np.zeros10()
+-
+np.array(10,0)
+Response: np.zeros(10)
+
+Feedback: Yes, use the method zeros()
+
+Correct answer: np.zeros(10)
+
+Score: 1 out of 1 Yes
+
+Question 6
+ What is an example of feature engineering in data preprocessing?
+
+Choices:
+-
+Converting a timestamp into parts like hour of the day and day of the week
+-
+Deleting records that contain missing values
+-
+Sampling an equal number of examples from each class in a dataset
+-
+Normalising the range of pixel values in images to [0,1]
+Response: Converting a timestamp into parts like hour of the day and day of the week
+
+Feedback: Yes, this is feature engineering
+
+Correct answer: Converting a timestamp into parts like hour of the day and day of the week
+
+Score: 1 out of 1 Yes
+
+Question 7
+ Which of the following is correct for creating a Numpy array from a list?
+
+Choices:
+-
+np.array([1, 2, 3, 4])
+-
+np.list([1, 2, 3, 4])
+-
+np.create_array([1, 2, 3, 4])
+-
+np.make([1, 2, 3, 4])
+Response: np.array([1, 2, 3, 4])
+
+Feedback: Yes, this is correct.
+
+Correct answer: np.array([1, 2, 3, 4])
+
+Score: 1 out of 1 Yes
+
+Question 8
+ Which method in pandas will permanently remove a column 'age' from DataFrame df?
+
+Choices:
+-
+df.drop('age')
+-
+df.remove('age')
+-
+df.drop('age', axis=1)
+-
+df.delete('age', axis=1)
+Response: df.drop('age', axis=1)
+
+Feedback: Yes, that is correct.
+
+Correct answer: df.drop('age', axis=1)
+
+Score: 1 out of 1 Yes
+
+Question 9
+ Which of the following best describes the purpose of data augmentation in machine learning?
+
+Choices:
+-
+To clean the data
+-
+To increase the size and diversity of the dataset without acquiring new data
+-
+To reduce the dimensionality of the data
+-
+To align the data with corporate policies
+Response: To increase the size and diversity of the dataset without acquiring new data
+
+Feedback: Yes, that is correct.
+
+Correct answer: To increase the size and diversity of the dataset without acquiring new data
+
+Score: 1 out of 1 Yes
+
+Question 10
+ Which of the following will give the shape of a DataFrame df?
+
+Choices:
+-
+df.shape()
+-
+df.shape
+-
+df.size()
+-
+df.dimensions()
+Response: df.shape()
+
+Feedback: No, that's a method.
+
+Correct answer: df.shape
+
+Score: 0 out of 1 No
+
+Question 11
+ How can you reset the index of a DataFrame df?
+
+Choices:
+-
+df.reset_index()
+-
+df.set_index()
+-
+df.index_reset()
+-
+df.reindex()
+Response: df.reset_index()
+
+Feedback: Yes, this is correct.
+
+Correct answer: df.reset_index()
+
+Score: 1 out of 1 Yes
+
+Question 12
+ Which function in Pandas is used to check the first few rows of a DataFrame?
+
+Choices:
+-
+df.first()
+-
+df.head()
+-
+df.begin()
+-
+df.start()
+Response: df.head()
+
+Feedback: Yes, this is correct.
+
+Correct answer: df.head()
+
+Score: 1 out of 1 Yes
+
+Question 13
+ In the context of GDPR, what is the 'right to be forgotten'?
+
+Choices:
+-
+The right of individuals to have their personal data deleted when no longer necessary
+-
+The right to forget the data shared with consent
+-
+The right to access personal data stored by companies
+-
+The right to encrypt personal data
+Response: The right of individuals to have their personal data deleted when no longer necessary
+
+Feedback: Yes, an individual has the right to request data deletion.
+
+Correct answer: The right of individuals to have their personal data deleted when no longer necessary
+
+Score: 1 out of 1 Yes
+
+Question 14
+ Which method is used to serialise a DataFrame df into a CSV file?
+
+Choices:
+-
+df.to_csv()
+-
+df.to_file()
+-
+df.write_csv()
+-
+df.export_csv()
+Response: df.to_csv()
+
+Feedback: Yes, this is correct.
+
+Correct answer: df.to_csv()
+
+Score: 1 out of 1 Yes
+
+Question 15
+ Why is it important to have data culture in a company?
+
+Choices:
+-
+It ensures that all employees are trained in data science
+-
+It promotes data-driven decision making throughout the organization
+-
+It mandates that all data be stored in the cloud
+-
+It focuses on purchasing the most advanced data analysis tools
+Response: It promotes data-driven decision making throughout the organization
+
+Feedback: Yes, it ensures an emphasis on data.
+
+Correct answer: It promotes data-driven decision making throughout the organization
+
+Score: 1 out of 1 Yes
+
+Question 16
+ How can you create a date range in pandas with monthly frequency starting from January 1, 2020?
+
+Choices:
+-
+pd.date_range(start='2020-01-01', freq='M', periods=12)
+-
+pd.period_range(start='2020-01-01', freq='M', periods=12)
+-
+pd.range_date(start='2020-01-01', freq='M', periods=12)
+-
+pd.datetime_range(start='2020-01-01', freq='M', periods=12)
+Response: pd.date_range(start='2020-01-01', freq='M', periods=12)
+
+Feedback: Yes, this is correct.
+
+Correct answer: pd.date_range(start='2020-01-01', freq='M', periods=12)
+
+Score: 1 out of 1 Yes
+
+Question 17
+ What does the iloc function do?
+
+Choices:
+-
+Converts data into a list
+-
+Accesses a group of rows and columns by integer positions
+-
+Checks the logic of the code
+-
+Illustrates the code
+Response: Accesses a group of rows and columns by integer positions
+
+Feedback: Yes, this is correct.
+
+Correct answer: Accesses a group of rows and columns by integer positions
+
+Score: 1 out of 1 Yes
+
+Question 18
+ What is the output of np.arange(5)?
+
+Choices:
+-
+[0, 1, 2, 3, 4, 5]
+-
+[1, 2, 3, 4, 5]
+-
+[0, 1, 2, 3, 4]
+-
+[5, 4, 3, 2, 1, 0]
+Response: [0, 1, 2, 3, 4]
+
+Feedback: Yes, this is correct.
+
+Correct answer: [0, 1, 2, 3, 4]
+
+Score: 1 out of 1 Yes
+
+Question 19
+ What does the pd.read_csv() function do in Pandas?
+
+Choices:
+-
+Writes data to a CSV file
+-
+Reads data from a CSV file into a DataFrame
+-
+Converts CSV data to JSON
+-
+None of the above
+Response: Reads data from a CSV file into a DataFrame
+
+Feedback: Yes, it reads CSV data into a DataFrame.
+
+Correct answer: Reads data from a CSV file into a DataFrame
+
+Score: 1 out of 1 Yes
+
+Question 20
+ In pandas, how would you select only the rows where the column 'age' is greater than 25?
+
+Choices:
+-
+df.loc['age' > 25]
+-
+df['age' > 25]
+-
+df.query('age' > 15)
+-
+df[df['age'] > 25]
+Response: df[df['age'] > 25]
+
+Feedback: Yes, this is correct.
+
+Correct answer: df[df['age'] > 25]
+
+Score: 1 out of 1 Yes
+
+Question 21
+ In pandas, what does the groupby() function do?
+
+Choices:
+-
+Groups the DataFrame into unique values
+-
+Groups the DataFrame based on column values
+-
+Sorts the DataFrame alphabetically
+-
+Filters the DataFrame based on a condition
+Response: Groups the DataFrame based on column values
+
+Feedback: Yes, by column value.
+
+Correct answer: Groups the DataFrame based on column values
+
+Score: 1 out of 1 Yes
+
+Question 22
+ What is considered Personally Identifiable Information (PII) under the GDPR?
+
+Choices:
+-
+Any information that can be used to directly or indirectly identify a person
+-
+Information that is anonymized
+-
+Data that cannot be used to trace back to an individual
+-
+Only the person's name and address
+Response: Any information that can be used to directly or indirectly identify a person
+
+Feedback: Yes, this is PII.
+
+Correct answer: Any information that can be used to directly or indirectly identify a person
+
+Score: 1 out of 1 Yes
+
+Question 23
+ How do you check for duplicate rows in a DataFrame df?
+
+Choices:
+-
+df.duplicates()
+-
+df.dupes()
+-
+df.duplicated()
+-
+df.copy()
+Response: df.duplicated()
+
+Feedback: Yes, this is correct.
+
+Correct answer: df.duplicated()
+
+Score: 1 out of 1 Yes
+
+Question 24
+ What role does 'C-level support' play in data projects within a company?
+
+Choices:
+-
+Technical support for data analytics tools
+-
+Financial support and strategic alignment for data initiatives
+-
+Day-to-day management of data entry tasks
+-
+Development of data applications
+Response: Day-to-day management of data entry tasks
+
+Feedback: No, C-level executives have the title chief.
+
+Correct answer: Financial support and strategic alignment for data initiatives
+
+Score: 0 out of 1 No
+
+Question 25
+ What is a common method of data collection in a corporate environment?
+
+Choices:
+-
+Random sampling from internet sources
+-
+Using APIs to collect data from internal software systems
+-
+Manual data entry by external contractors
+-
+Outsourcing data collection to third-party data vendors only
+Response: Using APIs to collect data from internal software systems
+
+Feedback: Yes, APIs are the standard in business.
+
+Correct answer: Using APIs to collect data from internal software systems
+
+Score: 1 out of 1 
